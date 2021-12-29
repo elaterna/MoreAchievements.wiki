@@ -28,7 +28,7 @@
 12."Bomb Tech" - Craft TNT from gunpowder and sand 
 13."You Can't See Me" - Get invisibility effect 
 
-> MoreAchievements/Special 
+> MoreAchievements/Special  
 1."I Am A Pillager" - Murder one of every villager profession with a crossbow    
 2."Sharp Teeth" - Let a fox pick up your sword  
 3."A Snowball's Chance in Hell" - Throw a snowball at a ghast   
