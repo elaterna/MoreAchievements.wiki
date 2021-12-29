@@ -28,7 +28,7 @@
 12."Bomb Tech" - Craft TNT from gunpowder and sand  
 13."You Can't See Me" - Get invisibility effect  
 
-> MoreAchievements/Special  
+> MoreAchievements/Special   
 1."I Am A Pillager" - Murder one of every villager profession with a crossbow    
 2."Sharp Teeth" - Let a fox pick up your sword  
 3."A Snowball's Chance in Hell" - Throw a snowball at a ghast   
@@ -38,7 +38,7 @@
 7."Living The Good Life" - Use a totem above 300 block height  
 8."Weird Creature" - Bred a horse and a donkey  
 
-> MoreAchievements/Statistics 
+> MoreAchievements/Statistics   
 1."Batman!" - Kill 50 bats  
 2."Sweet Home Alabama" - Plant 2000 wheat  
 3."Bamboozled" - Plant 500 bamboo   
