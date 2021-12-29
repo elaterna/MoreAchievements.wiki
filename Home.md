@@ -39,9 +39,9 @@
 8."Weird Creature" - Bred a horse and a donkey  
 
 > MoreAchievements/Statistics 
-1."I Am A Pillager" - Murder one of every villager profession with a crossbow    
-2."Sharp Teeth" - Let a fox pick up your sword  
-3."A Snowball's Chance in Hell" - Throw a snowball at a ghast   
-4."Saving Doggo" - Kill a skeleton, which is aiming at your dog   
-5."Painful Fight" - Kill an elder guardian with a stick  
-6."Close Call" - Have a netherite pickaxe on 1 durability  
+1."Batman!" - Kill 50 bats  
+2."Sweet Home Alabama" - Plant 2000 wheat  
+3."Bamboozled" - Plant 500 bamboo   
+4."Golden Bunny" - Jump 1000 times   
+5."Diamond Bunny" - Jump 5000 times  
+6."Professional Enchanter" - Enchant 100 items  
