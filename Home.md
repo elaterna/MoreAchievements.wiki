@@ -12,6 +12,7 @@
 8."So Many Bones" - Find a nether fossil  
 9."Skeleton Man" - Have 1 stack of bone blocks  
 10."What's Next?" - Discover every structure  
+11."Poseidon" - Kill a drowned using a trident from at least 45 blocks away  
 
 > MoreAchievements/Progress  
 1."Superman!" - Kill the ender dragon with your fist  
@@ -27,6 +28,7 @@
 11."Nuclear Fusion" - Strike a creeper, villager, pig and mooshroom with lightning at once  
 12."Bomb Tech" - Craft TNT from gunpowder and sand  
 13."You Can't See Me" - Get invisibility effect  
+14."Hades" - Summon a wither in the nether and kill it
 
 > MoreAchievements/Special   
 1."I Am A Pillager" - Murder one of every villager profession with a crossbow    
