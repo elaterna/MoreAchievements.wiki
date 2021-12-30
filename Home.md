@@ -41,7 +41,6 @@
 > MoreAchievements/Statistics   
 1."Batman!" - Kill 50 bats  
 2."Sweet Home Alabama" - Plant 2000 wheat  
-3."Bamboozled" - Plant 500 bamboo   
-4."Golden Bunny" - Jump 1000 times   
-5."Diamond Bunny" - Jump 5000 times  
+3."Bamboozled" - Plant 500 bamboo     
+5."Goat" - Jump 5000 times  
 6."Professional Enchanter" - Enchant 100 items  
