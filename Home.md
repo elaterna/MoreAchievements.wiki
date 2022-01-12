@@ -9,10 +9,10 @@
 5."Burn In Hell" - Kill a pillager with tnt  
 6."I Wonder Who Built It" - Find a jungle temple  
 7."Bad Dreams" - Go to bed in a jungle temple  
-8."So Many Bones" - Find a nether fossil  
-9."Skeleton Man" - Have 1 stack of bone blocks  
-10."What's Next?" - Discover every structure  
-11."Poseidon" - Kill a drowned using a trident from at least 45 blocks away  
+8."What's Next?" - Discover every structure  
+9."Poseidon" - Kill a drowned using a trident from at least 45 blocks away  
+10."Tank Time!" - Catch every fish in a bucket  
+11."Mile High Club!" - Sleep in a bed at 318 block height  
 
 > MoreAchievements/Progress  
 1."Superman!" - Kill the ender dragon with your fist  
