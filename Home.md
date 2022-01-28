@@ -23,12 +23,11 @@
 6."Flying Like A Bird" - Use a firework rocket with an elytra  
 7."Path To Immortality" - Enchant something with mending  
 8."I Wonder What It's For" - Obtain redstone  
-9."A Touch of Electricity" - Place down redstone wire  
-10."A Lot Of Electricity" - Let a lightning hit a creeper  
-11."Nuclear Fusion" - Strike a creeper, villager, pig and mooshroom with lightning at once  
-12."Bomb Tech" - Craft TNT from gunpowder and sand  
-13."You Can't See Me" - Get invisibility effect  
-14."Hades" - Summon a wither in the nether and kill it
+9."A Lot Of Electricity" - Let a lightning hit a creeper  
+10."Nuclear Fusion" - Strike a creeper, villager, pig and mooshroom with lightning at once  
+11."Bomb Tech" - Craft TNT from gunpowder and sand  
+12."You Can't See Me" - Get invisibility effect  
+13."Hades" - Summon a wither in the nether and kill it
 
 > MoreAchievements/Special   
 1."I Am A Pillager" - Murder one of every villager profession with a crossbow    
