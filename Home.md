@@ -45,3 +45,4 @@
 3."Bamboozled" - Plant 500 bamboo     
 4."Goat" - Jump 10.000 times  
 5."Professional Enchanter" - Enchant 100 items  
+6."Overachiever" - Get every achievement from MoreAchievements  
