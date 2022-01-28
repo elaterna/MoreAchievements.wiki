@@ -13,6 +13,8 @@
 9."Poseidon" - Kill a drowned using a trident from at least 45 blocks away  
 10."Tank Time!" - Catch every fish in a bucket  
 11."Mile High Club!" - Sleep in a bed at 318 block height  
+12."Mmm.. Goat Juice" - Milk a goat with a bucket  
+13."Now What?" - Make a pillager break his own crossbow
 
 > MoreAchievements/Progress  
 1."Superman!" - Kill the ender dragon with your fist  
