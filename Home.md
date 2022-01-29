@@ -26,7 +26,7 @@
 7."Path To Immortality" - Enchant something with mending  
 8."I Wonder What It's For" - Obtain redstone  
 9."A Lot Of Electricity" - Hit a creeper with a channeled lightning  
-10."Nuclear Fusion" - Strike a creeper, villager, pig and mooshroom with a channeled lightning at once 
+10."Nuclear Fusion" - Strike a creeper, villager, pig and mooshroom with a channeled lightning at once   
 11."Bomb Tech" - Craft TNT from gunpowder and sand  
 12."You Can't See Me" - Get invisibility effect  
 13."Hades" - Summon a wither in the nether and kill it
