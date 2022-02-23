@@ -14,10 +14,11 @@
 10."Tank Time!" - Catch every fish in a bucket  
 11."Mile High Club!" - Sleep in a bed at 318 block height  
 12."Mmm.. Goat Juice" - Milk a goat with a bucket  
-13."Now What?" - Make a pillager break his own crossbow
+13."Now What?" - Make a pillager break his own crossbow  
+14."Emergency Hair Cut" - Shear a snow golem while it is on fire
 
 > MoreAchievements/Progress  
-1."Superman!" - Kill the ender dragon with your fist  
+1."Superman!" - Kill a ravager with your fist  
 2."The Cure!" - Drink a bottle of honey to cure poison effect  
 3."Spooky Flower" - Obtain a wither rose  
 4."Path To Wisdom" - Reach 100 experience levels   
