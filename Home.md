@@ -9,13 +9,12 @@
 5."Burn In Hell" - Kill a pillager with tnt  
 6."I Wonder Who Built It" - Find a jungle temple  
 7."Bad Dreams" - Go to bed in a jungle temple  
-8."What's Next?" - Discover every structure  
-9."Poseidon" - Kill a drowned using a trident from at least 45 blocks away  
-10."Tank Time!" - Catch every fish in a bucket  
-11."Mile High Club!" - Sleep in a bed at 318 block height  
-12."Mmm.. Goat Juice" - Milk a goat with a bucket  
-13."Now What?" - Make a pillager break his own crossbow  
-14."Emergency Hair Cut" - Shear a snow golem while it is on fire
+8."Poseidon" - Kill a drowned using a trident from at least 45 blocks away  
+9."Tank Time!" - Catch every fish in a bucket  
+10."Mile High Club!" - Sleep in a bed at 318 block height  
+11."Mmm.. Goat Juice" - Milk a goat with a bucket  
+12."Now What?" - Make a pillager break his own crossbow  
+13."Emergency Hair Cut" - Shear a snow golem while it is on fire
 
 > MoreAchievements/Progress  
 1."Superman!" - Kill a warden  
