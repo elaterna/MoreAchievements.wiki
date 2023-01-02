@@ -17,7 +17,7 @@
 13."Emergency Hair Cut" - Shear a snow golem while it is on fire
 
 > MoreAchievements/Progress  
-1."Superman!" - Kill a warden  
+1."Free.... For Now" - Kill the warden  
 2."The Cure!" - Drink a bottle of honey to cure poison effect  
 3."Spooky Flower" - Obtain a wither rose  
 4."Path To Wisdom" - Reach 100 experience levels   
